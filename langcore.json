@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "name": {
-    "en": "Silver Draw",
-    "zh-CN": "Silver Draw"
+    "en": "Silver Link",
+    "zh-CN": "Silver Link"
   },
-  "description": "Silver Draw",
+  "description": "Silver Link",
   "author": "Misakago",
   "license": "CC-BY-NC-ND-4.0",
   "characters": [
     {
-      "id": "silver-draw",
-      "pack": "characters/silver-draw/pack.json"
+      "id": "silver-link",
+      "pack": "characters/silver-link/pack.json"
     }
   ],
   "accessories": [],
