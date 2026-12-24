@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "id": "lotr-match",
+  "order": 100,
+  "accent": "#B03946",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "parts/cap.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0,
+      "offsetY": 0
+    },
+    "hairPhysics": {
+      "damping": 1,
+      "impulse": 1.18
+    },
+    "lashBend": false,
+    "eyeGaze": {
+      "irisX": 4,
+      "irisUpY": 2,
+      "irisDownY": 2
+    }
+  },
+  "i18n": {
+    "en": {
+      "name": "LOTR Match",
+      "studioTitle": "LOTR Match",
+      "tagline": "LOTR",
+      "keywords": "lotr cap glasses",
+      "featureHint": "Topi dan kacamata"
+    }
+  },
+  "expressions": [
+    {
+      "id": "neutral",
+      "name": "Lengkap",
+      "params": {},
+      "partVisibility": {
+        "cap": true,
+        "glasses": true,
+        "mouth_frown": false,
+        "mouth_closed": true
+      }
+    },
+    {
+      "id": "plain",
+      "name": "Tanpa aksesori",
+      "params": {},
+      "partVisibility": {
+        "cap": false,
+        "glasses": false,
+        "mouth_frown": false,
+        "mouth_closed": true
+      }
+    },
+    {
+      "id": "hat",
+      "name": "Topi",
+      "params": {},
+      "partVisibility": {
+        "cap": true,
+        "glasses": false,
+        "mouth_frown": false,
+        "mouth_closed": true
+      }
+    },
+    {
+      "id": "specs",
+      "name": "Kacamata",
+      "params": {},
+      "partVisibility": {
+        "cap": false,
+        "glasses": true,
+        "mouth_frown": false,
+        "mouth_closed": true
+      }
+    },
+    {
+      "id": "happy",
+      "name": "Senyum",
+      "params": {
+        "ParamMouthForm": 0.85
+      },
+      "partVisibility": {
+        "cap": true,
+        "glasses": true,
+        "mouth_frown": false,
+        "mouth_closed": true
+      }
+    },
+    {
+      "id": "wink",
+      "name": "Kedip",
+      "params": {
+        "ParamEyeROpen": 0
+      },
+      "partVisibility": {
+        "cap": true,
+        "glasses": true,
+        "mouth_frown": false,
+        "mouth_closed": true
+      }
+    },
+    {
+      "id": "pout",
+      "name": "Cemberut",
+      "params": {
+        "ParamMouthForm": -0.7
+      },
+      "partVisibility": {
+        "cap": true,
+        "glasses": true,
+        "mouth_frown": true,
+        "mouth_closed": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "name": {
+    "en": "LOTR Match",
+    "zh-CN": "LOTR Match"
+  },
+  "description": "LOTR Match",
+  "characters": [
+    {
+      "id": "lotr-match",
+      "pack": "characters/lotr-match/pack.json"
+    }
+  ],
+  "accessories": [],
+  "plugins": []
+}
