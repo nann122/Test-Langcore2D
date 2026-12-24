@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "silver-flow",
+  "order": 100,
+  "accent": "#68B9E8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "icon"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0,
+      "offsetY": 5
+    },
+    "eyeGaze": {
+      "highlightMainY": 2,
+      "highlightSubX": 5,
+      "pupilDownY": 2,
+      "highlightSubY": 2,
+      "pupilX": 5,
+      "irisDownY": 3,
+      "highlightMainX": 5,
+      "irisX": 7,
+      "irisUpY": 3,
+      "pupilUpY": 2
+    },
+    "hairPhysics": {
+      "damping": 1.08,
+      "impulse": 1.16
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "en": {
+      "name": "Silver Flow",
+      "studioTitle": "Silver Flow",
+      "tagline": "Nine-direction head tracking",
+      "keywords": "silver gamer motion",
+      "featureHint": "Head turns, nods, gaze and hair follow-through"
+    }
+  }
+}

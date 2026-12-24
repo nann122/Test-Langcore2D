@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "name": {
-    "en": "Silver Motion",
+    "en": "Silver Flow",
     "zh-CN": "银发少年 Motion"
   },
-  "description": "Silver Motion",
+  "description": "Silver Flow",
   "author": "Misakago",
   "license": "CC-BY-NC-ND-4.0",
   "characters": [
     {
-      "id": "silver-motion",
-      "pack": "characters/silver-motion/pack.json"
+      "id": "silver-flow",
+      "pack": "characters/silver-flow/pack.json"
     }
   ],
   "accessories": [],
