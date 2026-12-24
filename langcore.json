@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "name": {
-    "en": "Silver 45",
-    "zh-CN": "银发少年 Motion"
+    "en": "Silver Match",
+    "zh-CN": "Silver Match"
   },
-  "description": "Silver 45",
+  "description": "Silver Match",
   "author": "Misakago",
   "license": "CC-BY-NC-ND-4.0",
   "characters": [
     {
-      "id": "silver-45",
-      "pack": "characters/silver-45/pack.json"
+      "id": "silver-match",
+      "pack": "characters/silver-match/pack.json"
     }
   ],
   "accessories": [],
