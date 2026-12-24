@@ -1,11 +1,15 @@
 {
   "schema": 1,
   "name": {
-    "en": "LOTR Match",
-    "zh-CN": "LOTR Match"
+    "en": "Silver + LOTR",
+    "zh-CN": "Silver + LOTR"
   },
-  "description": "LOTR Match",
+  "description": "Silver + LOTR",
   "characters": [
+    {
+      "id": "silver-presisi4",
+      "pack": "characters/silver-presisi4/pack.json"
+    },
     {
       "id": "lotr-match",
       "pack": "characters/lotr-match/pack.json"
