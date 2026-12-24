@@ -1,18 +1,1 @@
-{
-  "schema": 1,
-  "name": {
-    "en": "Silver Fit",
-    "zh-CN": "Silver Fit"
-  },
-  "description": "Silver Fit",
-  "author": "Misakago",
-  "license": "CC-BY-NC-ND-4.0",
-  "characters": [
-    {
-      "id": "silver-fit",
-      "pack": "characters/silver-fit/pack.json"
-    }
-  ],
-  "accessories": [],
-  "plugins": []
-}
+{"schema":1,"name":{"en":"Silver True","zh-CN":"Silver True"},"description":"Silver True","author":"Misakago","license":"CC-BY-NC-ND-4.0","characters":[{"id":"silver-true","pack":"characters/silver-true/pack.json"}],"accessories":[],"plugins":[]}
