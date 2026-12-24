@@ -1,1 +1,16 @@
-{"schema":1,"name":{"en":"Silver Blink","zh-CN":"Silver Blink"},"description":"Silver Blink","author":"Misakago","license":"CC-BY-NC-ND-4.0","characters":[{"id":"silver-blink","pack":"characters/silver-blink/pack.json"}],"accessories":[],"plugins":[]}
+{
+  "schema": 1,
+  "name": {
+    "en": "Silver Presisi",
+    "zh-CN": "Silver Presisi"
+  },
+  "description": "Silver Presisi",
+  "characters": [
+    {
+      "id": "silver-presisi",
+      "pack": "characters/silver-presisi/pack.json"
+    }
+  ],
+  "accessories": [],
+  "plugins": []
+}

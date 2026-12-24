@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "id": "silver-presisi",
+  "order": 100,
+  "accent": "#5782CB",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "parts/hair_bangs.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0,
+      "offsetY": 0
+    },
+    "hairPhysics": {
+      "damping": 1,
+      "impulse": 1.27
+    },
+    "lashBend": false
+  },
+  "i18n": {
+    "en": {
+      "name": "Silver Presisi",
+      "studioTitle": "Silver Presisi",
+      "tagline": "Silver",
+      "keywords": "silver presisi gamer",
+      "featureHint": "Nintendo ON / OFF"
+    }
+  },
+  "expressions": [
+    {
+      "id": "neutral",
+      "name": "Neutral · Nintendo ON",
+      "params": {},
+      "partVisibility": {
+        "body_torso": true,
+        "rest_R": false,
+        "rest_L": false,
+        "jacket_torso": false,
+        "rest_cowl": false,
+        "mouth_frown": false,
+        "mouth_closed": true
+      }
+    },
+    {
+      "id": "neutral_off",
+      "name": "Neutral · Nintendo OFF",
+      "params": {},
+      "partVisibility": {
+        "body_torso": false,
+        "rest_R": true,
+        "rest_L": true,
+        "jacket_torso": true,
+        "rest_cowl": true,
+        "mouth_frown": false,
+        "mouth_closed": true
+      }
+    },
+    {
+      "id": "happy_on",
+      "name": "Happy · Nintendo ON",
+      "params": {
+        "ParamMouthForm": 0.85
+      },
+      "partVisibility": {
+        "body_torso": true,
+        "rest_R": false,
+        "rest_L": false,
+        "jacket_torso": false,
+        "rest_cowl": false,
+        "mouth_frown": false,
+        "mouth_closed": true
+      }
+    },
+    {
+      "id": "happy_off",
+      "name": "Happy · Nintendo OFF",
+      "params": {
+        "ParamMouthForm": 0.85
+      },
+      "partVisibility": {
+        "body_torso": false,
+        "rest_R": true,
+        "rest_L": true,
+        "jacket_torso": true,
+        "rest_cowl": true,
+        "mouth_frown": false,
+        "mouth_closed": true
+      }
+    },
+    {
+      "id": "pout_on",
+      "name": "Pout · Nintendo ON",
+      "params": {
+        "ParamMouthForm": -0.7
+      },
+      "partVisibility": {
+        "body_torso": true,
+        "rest_R": false,
+        "rest_L": false,
+        "jacket_torso": false,
+        "rest_cowl": false,
+        "mouth_frown": true,
+        "mouth_closed": false
+      }
+    },
+    {
+      "id": "pout_off",
+      "name": "Pout · Nintendo OFF",
+      "params": {
+        "ParamMouthForm": -0.7
+      },
+      "partVisibility": {
+        "body_torso": false,
+        "rest_R": true,
+        "rest_L": true,
+        "jacket_torso": true,
+        "rest_cowl": true,
+        "mouth_frown": true,
+        "mouth_closed": false
+      }
+    },
+    {
+      "id": "wink_on",
+      "name": "Wink · Nintendo ON",
+      "params": {
+        "ParamEyeROpen": 0
+      },
+      "partVisibility": {
+        "body_torso": true,
+        "rest_R": false,
+        "rest_L": false,
+        "jacket_torso": false,
+        "rest_cowl": false,
+        "mouth_frown": false,
+        "mouth_closed": true
+      }
+    },
+    {
+      "id": "wink_off",
+      "name": "Wink · Nintendo OFF",
+      "params": {
+        "ParamEyeROpen": 0
+      },
+      "partVisibility": {
+        "body_torso": false,
+        "rest_R": true,
+        "rest_L": true,
+        "jacket_torso": true,
+        "rest_cowl": true,
+        "mouth_frown": false,
+        "mouth_closed": true
+      }
+    }
+  ]
+}
