@@ -62,28 +62,6 @@
       "opacity": 1
     },
     {
-      "id": "ribbon_R",
-      "name": "Right Lower Ribbon",
-      "nameZh": "右垂坠机能飘带",
-      "group": "accessory",
-      "zIndex": 1,
-      "pivot": [
-        0.2986111111111111,
-        0.7569444444444444
-      ],
-      "meshCols": 6,
-      "meshRows": 12,
-      "src": "parts/ribbon_R.png",
-      "bounds": {
-        "x": 150,
-        "y": 851,
-        "w": 133,
-        "h": 301
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
       "id": "arm_R",
       "name": "Right Arm & Sleeve",
       "nameZh": "右臂与机能蓬蓬袖",
@@ -128,73 +106,6 @@
       "opacity": 1
     },
     {
-      "id": "body_inner",
-      "name": "Inner LC Crop & Legs",
-      "nameZh": "内搭躯干与腿部",
-      "group": "body",
-      "zIndex": 4,
-      "pivot": [
-        0.5,
-        0.3689236111111111
-      ],
-      "meshCols": 16,
-      "meshRows": 36,
-      "src": "parts/body_inner.png",
-      "bounds": {
-        "x": 262,
-        "y": 328,
-        "w": 341,
-        "h": 824
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "neck_shadow",
-      "name": "Dynamic Chin Shadow",
-      "nameZh": "动态下颌颈影",
-      "group": "body",
-      "zIndex": 5,
-      "pivot": [
-        0.5,
-        0.3246527777777778
-      ],
-      "meshCols": 6,
-      "meshRows": 4,
-      "clipBy": "body_inner",
-      "src": "parts/neck_shadow.png",
-      "bounds": {
-        "x": 401,
-        "y": 353,
-        "w": 63,
-        "h": 30
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "skirt_pleated",
-      "name": "Pleated Skirt (Cloth)",
-      "nameZh": "独立百褶裙摆（布料物理）",
-      "group": "body",
-      "zIndex": 6,
-      "pivot": [
-        0.5,
-        0.5859375
-      ],
-      "meshCols": 16,
-      "meshRows": 14,
-      "src": "parts/skirt_pleated.png",
-      "bounds": {
-        "x": 189,
-        "y": 641,
-        "w": 484,
-        "h": 420
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
       "id": "jacket_torso",
       "name": "White Tech Jacket",
       "nameZh": "白色机能风短外套",
@@ -212,116 +123,6 @@
         "y": 380,
         "w": 388,
         "h": 359
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "strap_R",
-      "name": "Right Shoulder Strap",
-      "nameZh": "右肩垂坠菱环带",
-      "group": "accessory",
-      "zIndex": 8,
-      "pivot": [
-        0.375,
-        0.3819444444444444
-      ],
-      "meshCols": 4,
-      "meshRows": 12,
-      "src": "parts/strap_R.png",
-      "bounds": {
-        "x": 252,
-        "y": 413,
-        "w": 98,
-        "h": 376
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "strap_L",
-      "name": "Left Shoulder Strap",
-      "nameZh": "左肩垂坠菱环带",
-      "group": "accessory",
-      "zIndex": 9,
-      "pivot": [
-        0.625,
-        0.3819444444444444
-      ],
-      "meshCols": 4,
-      "meshRows": 12,
-      "src": "parts/strap_L.png",
-      "bounds": {
-        "x": 514,
-        "y": 414,
-        "w": 96,
-        "h": 303
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "hip_pouch_ribbon_L",
-      "name": "Hip Pouch, Tag & LC Ribbon",
-      "nameZh": "腰包、蓝牌与 LC 飘带",
-      "group": "accessory",
-      "zIndex": 10,
-      "pivot": [
-        0.6192129629629629,
-        0.6206597222222222
-      ],
-      "meshCols": 10,
-      "meshRows": 16,
-      "src": "parts/hip_pouch_ribbon_L.png",
-      "bounds": {
-        "x": 466,
-        "y": 691,
-        "w": 249,
-        "h": 461
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "cat_ear_R",
-      "name": "Right Cyber Cat Ear",
-      "nameZh": "右机械发光猫耳",
-      "group": "accessory",
-      "zIndex": 11,
-      "pivot": [
-        0.41435185185185186,
-        0.1519097222222222
-      ],
-      "meshCols": 6,
-      "meshRows": 6,
-      "src": "parts/cat_ear_R.png",
-      "bounds": {
-        "x": 278,
-        "y": 50,
-        "w": 125,
-        "h": 169
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "cat_ear_L",
-      "name": "Left Cyber Cat Ear",
-      "nameZh": "左机械发光猫耳",
-      "group": "accessory",
-      "zIndex": 12,
-      "pivot": [
-        0.5856481481481481,
-        0.1519097222222222
-      ],
-      "meshCols": 6,
-      "meshRows": 6,
-      "src": "parts/cat_ear_L.png",
-      "bounds": {
-        "x": 461,
-        "y": 50,
-        "w": 125,
-        "h": 169
       },
       "visible": true,
       "opacity": 1
@@ -505,98 +306,6 @@
       "opacity": 1
     },
     {
-      "id": "eye_R_highlight_sub",
-      "name": "Right Sub-Sparkle",
-      "nameZh": "右眼青光次高光",
-      "group": "face",
-      "zIndex": 21,
-      "pivot": [
-        0.4437607509541472,
-        0.2421875
-      ],
-      "meshCols": 4,
-      "meshRows": 4,
-      "clipBy": "eye_R_sclera",
-      "src": "parts/eye_R_highlight_sub.png",
-      "bounds": {
-        "x": 369,
-        "y": 280,
-        "w": 33,
-        "h": 19
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_L_highlight_sub",
-      "name": "Left Sub-Sparkle",
-      "nameZh": "左眼青光次高光",
-      "group": "face",
-      "zIndex": 22,
-      "pivot": [
-        0.5560960563252739,
-        0.24111357307796796
-      ],
-      "meshCols": 4,
-      "meshRows": 4,
-      "clipBy": "eye_L_sclera",
-      "src": "parts/eye_L_highlight_sub.png",
-      "bounds": {
-        "x": 461,
-        "y": 279,
-        "w": 40,
-        "h": 20
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_R_highlight_main",
-      "name": "Right Jelly Highlight",
-      "nameZh": "右眼果冻主高光",
-      "group": "face",
-      "zIndex": 23,
-      "pivot": [
-        0.4437607509541472,
-        0.2421875
-      ],
-      "meshCols": 4,
-      "meshRows": 4,
-      "clipBy": "eye_R_sclera",
-      "src": "parts/eye_R_highlight_main.png",
-      "bounds": {
-        "x": 379,
-        "y": 263,
-        "w": 22,
-        "h": 28
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_L_highlight_main",
-      "name": "Left Jelly Highlight",
-      "nameZh": "左眼果冻主高光",
-      "group": "face",
-      "zIndex": 24,
-      "pivot": [
-        0.5560960563252739,
-        0.24111357307796796
-      ],
-      "meshCols": 4,
-      "meshRows": 4,
-      "clipBy": "eye_L_sclera",
-      "src": "parts/eye_L_highlight_main.png",
-      "bounds": {
-        "x": 458,
-        "y": 263,
-        "w": 46,
-        "h": 28
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
       "id": "eye_R_starry",
       "name": "Right LangCore Star",
       "nameZh": "右眼语核星芒（星星眼）",
@@ -726,50 +435,6 @@
         "y": 245,
         "w": 81,
         "h": 50
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_R_crease",
-      "name": "Right Double Eyelid",
-      "nameZh": "右眼双眼皮褶皱",
-      "group": "face",
-      "zIndex": 31,
-      "pivot": [
-        0.4437607509541472,
-        0.2421875
-      ],
-      "meshCols": 6,
-      "meshRows": 2,
-      "src": "parts/eye_R_crease.png",
-      "bounds": {
-        "x": 368,
-        "y": 248,
-        "w": 40,
-        "h": 18
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "eye_L_crease",
-      "name": "Left Double Eyelid",
-      "nameZh": "左眼双眼皮褶皱",
-      "group": "face",
-      "zIndex": 32,
-      "pivot": [
-        0.5560960563252739,
-        0.24111357307796796
-      ],
-      "meshCols": 6,
-      "meshRows": 2,
-      "src": "parts/eye_L_crease.png",
-      "bounds": {
-        "x": 454,
-        "y": 248,
-        "w": 39,
-        "h": 17
       },
       "visible": true,
       "opacity": 1
@@ -1058,28 +723,6 @@
         "y": 62,
         "w": 315,
         "h": 284
-      },
-      "visible": true,
-      "opacity": 1
-    },
-    {
-      "id": "ahoge",
-      "name": "Bouncy Ahoge",
-      "nameZh": "独立呆毛（高弹物理）",
-      "group": "hair",
-      "zIndex": 46,
-      "pivot": [
-        0.46412037037037035,
-        0.0642361111111111
-      ],
-      "meshCols": 6,
-      "meshRows": 6,
-      "src": "parts/ahoge.png",
-      "bounds": {
-        "x": 383,
-        "y": 31,
-        "w": 88,
-        "h": 55
       },
       "visible": true,
       "opacity": 1
