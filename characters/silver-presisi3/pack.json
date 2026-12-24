@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "id": "silver-presisi4",
+  "id": "silver-presisi3",
   "order": 100,
   "accent": "#5782CB",
   "assetBase": ".",
@@ -24,8 +24,8 @@
   },
   "i18n": {
     "en": {
-      "name": "Silver Presisi IV",
-      "studioTitle": "Silver Presisi IV",
+      "name": "Silver Presisi III",
+      "studioTitle": "Silver Presisi III",
       "tagline": "Silver",
       "keywords": "silver presisi gamer",
       "featureHint": "Nintendo ON / OFF"

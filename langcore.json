@@ -7,8 +7,8 @@
   "description": "Silver + LOTR",
   "characters": [
     {
-      "id": "silver-presisi4",
-      "pack": "characters/silver-presisi4/pack.json"
+      "id": "silver-presisi3",
+      "pack": "characters/silver-presisi3/pack.json"
     },
     {
       "id": "lotr-match",
@@ -18,3 +18,4 @@
   "accessories": [],
   "plugins": []
 }
+
