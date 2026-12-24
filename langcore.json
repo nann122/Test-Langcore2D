@@ -2,15 +2,15 @@
   "schema": 1,
   "name": {
     "zh-CN": "银发少年 Original",
-    "en": "Silver Original"
+    "en": "Silver Track"
   },
-  "description": "Silver Original",
+  "description": "Silver Track",
   "author": "Misakago",
   "license": "CC-BY-NC-ND-4.0",
   "characters": [
     {
-      "id": "silver-original",
-      "pack": "characters/silver-original/pack.json"
+      "id": "silver-track",
+      "pack": "characters/silver-track/pack.json"
     }
   ],
   "accessories": [],

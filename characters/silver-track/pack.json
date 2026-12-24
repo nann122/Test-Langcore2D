@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "id": "silver-track",
+  "order": 100,
+  "accent": "#68B9E8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "icon"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0,
+      "offsetY": 5
+    },
+    "eyeGaze": {
+      "highlightMainY": 2,
+      "highlightSubX": 5,
+      "pupilDownY": 2,
+      "highlightSubY": 2,
+      "pupilX": 5,
+      "irisDownY": 2,
+      "highlightMainX": 5,
+      "irisX": 5,
+      "irisUpY": 2,
+      "pupilUpY": 2
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "en": {
+      "studioTitle": "Silver Original",
+      "name": "Silver Track",
+      "tagline": "Silver-haired gamer",
+      "keywords": "silver gamer",
+      "featureHint": "Original portrait rig"
+    }
+  }
+}

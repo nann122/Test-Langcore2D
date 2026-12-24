@@ -1,0 +1,387 @@
+{
+  "modelName": "Silver Track",
+  "version": "3.0.0-commercial-nb3-full",
+  "canvasWidth": 1122,
+  "canvasHeight": 1402,
+  "headPivot": [
+    0.5,
+    0.35
+  ],
+  "neckPivot": [
+    0.5,
+    0.38
+  ],
+  "eyeLCenter": [
+    0.5659536541889483,
+    0.23823109843081314
+  ],
+  "eyeRCenter": [
+    0.4322638146167558,
+    0.23823109843081314
+  ],
+  "mouthCenter": [
+    0.49910873440285203,
+    0.3202567760342368
+  ],
+  "bust": {
+    "left": [
+      0.553241,
+      0.448785
+    ],
+    "right": [
+      0.446759,
+      0.448785
+    ],
+    "radius": [
+      0.053241,
+      0.039931
+    ],
+    "amount": 0
+  },
+  "parts": [
+    {
+      "id": "jacket_torso",
+      "name": "jacket_torso",
+      "nameZh": "jacket_torso",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        0.49910873440285203,
+        0.44935805991440797
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/jacket_torso.png",
+      "bounds": {
+        "w": 1122,
+        "h": 1402,
+        "x": 0,
+        "y": 0
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "face_base",
+      "nameZh": "face_base",
+      "group": "head",
+      "zIndex": 4,
+      "pivot": [
+        0.49910873440285203,
+        0.3437945791726106
+      ],
+      "meshCols": 36,
+      "meshRows": 36,
+      "src": "parts/face_base.png",
+      "bounds": {
+        "y": 0,
+        "x": 264,
+        "h": 522,
+        "w": 590
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "eye_R_sclera",
+      "nameZh": "eye_R_sclera",
+      "group": "face",
+      "zIndex": 5,
+      "pivot": [
+        0.4322638146167558,
+        0.23894436519258203
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/eye_R_sclera.png",
+      "bounds": {
+        "y": 310,
+        "x": 434,
+        "h": 50,
+        "w": 88
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "eye_R_iris",
+      "nameZh": "eye_R_iris",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        0.4322638146167558,
+        0.23894436519258203
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/eye_R_iris.png",
+      "bounds": {
+        "y": 310,
+        "x": 461,
+        "h": 50,
+        "w": 50
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "eye_R_lashes_upper",
+      "nameZh": "eye_R_lashes_upper",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        0.43137254901960786,
+        0.22467902995720399
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "y": 293,
+        "x": 418,
+        "h": 55,
+        "w": 114
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "eye_R_lashes_lower",
+      "nameZh": "eye_R_lashes_lower",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        0.43137254901960786,
+        0.25392296718972895
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "y": 348,
+        "x": 452,
+        "h": 16,
+        "w": 58
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "eye_R_closed",
+      "nameZh": "eye_R_closed",
+      "group": "face",
+      "zIndex": 9,
+      "pivot": [
+        0.43137254901960786,
+        0.23894436519258203
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/eye_R_closed.png",
+      "bounds": {
+        "y": 327,
+        "x": 437,
+        "h": 19,
+        "w": 85
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "eye_R_starry",
+      "nameZh": "eye_R_starry",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        0.4322638146167558,
+        0.23894436519258203
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/eye_R_starry.png",
+      "bounds": {
+        "y": 310,
+        "x": 461,
+        "h": 50,
+        "w": 50
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "brow_R",
+      "nameZh": "brow_R",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        0.43404634581105167,
+        0.19828815977175462
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/brow_R.png",
+      "bounds": {
+        "y": 266,
+        "x": 453,
+        "h": 24,
+        "w": 72
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "mouth_cavity",
+      "nameZh": "mouth_cavity",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        0.49910873440285203,
+        0.3202567760342368
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/mouth_cavity.png",
+      "bounds": {
+        "y": 432,
+        "x": 539,
+        "h": 35,
+        "w": 42
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "mouth_teeth",
+      "nameZh": "mouth_teeth",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        0.49910873440285203,
+        0.3202567760342368
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/mouth_teeth.png",
+      "bounds": {
+        "y": 435,
+        "x": 543,
+        "h": 9,
+        "w": 34
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "mouth_tongue",
+      "nameZh": "mouth_tongue",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        0.49910873440285203,
+        0.3202567760342368
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/mouth_tongue.png",
+      "bounds": {
+        "y": 447,
+        "x": 544,
+        "h": 17,
+        "w": 32
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "mouth_lip_open",
+      "nameZh": "mouth_lip_open",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        0.49910873440285203,
+        0.3202567760342368
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/mouth_lip_open.png",
+      "bounds": {
+        "y": 432,
+        "x": 539,
+        "h": 35,
+        "w": 42
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "mouth_pout",
+      "nameZh": "mouth_pout",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        0.49910873440285203,
+        0.3202567760342368
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/mouth_pout.png",
+      "bounds": {
+        "y": 438,
+        "x": 552,
+        "h": 22,
+        "w": 16
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "mouth_closed",
+      "nameZh": "mouth_closed",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        0.49910873440285203,
+        0.3202567760342368
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "parts/mouth_closed.png",
+      "bounds": {
+        "w": 36,
+        "h": 6,
+        "x": 542,
+        "y": 446
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ],
+  "headRange": {
+    "z": 0.67,
+    "x": 0.32,
+    "y": 0.32
+  },
+  "mouth": {
+    "fallbackJawGain": 0.28,
+    "shiftGain": 0.4,
+    "pressGain": 0.5,
+    "pxScale": 0.64,
+    "roundGain": 0.65,
+    "openGain": 1.12,
+    "formGain": 0.32
+  }
+}
