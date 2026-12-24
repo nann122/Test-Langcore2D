@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "name": {
-    "en": "Silver Presisi III",
-    "zh-CN": "Silver Presisi III"
+    "en": "Silver Presisi IV",
+    "zh-CN": "Silver Presisi IV"
   },
-  "description": "Silver Presisi III",
+  "description": "Silver Presisi IV",
   "characters": [
     {
-      "id": "silver-presisi3",
-      "pack": "characters/silver-presisi3/pack.json"
+      "id": "silver-presisi4",
+      "pack": "characters/silver-presisi4/pack.json"
     }
   ],
   "accessories": [],
