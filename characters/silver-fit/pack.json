@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "id": "silver-fit",
+  "order": 100,
+  "accent": "#68B9E8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0,
+      "offsetY": 5
+    },
+    "eyeGaze": {
+      "highlightMainY": 2,
+      "highlightSubX": 4,
+      "pupilDownY": 2,
+      "highlightSubY": 2,
+      "pupilX": 5,
+      "irisDownY": 2,
+      "highlightMainX": 4,
+      "irisX": 4,
+      "irisUpY": 2,
+      "pupilUpY": 2
+    },
+    "hairPhysics": {
+      "damping": 0.98,
+      "impulse": 1.25
+    },
+    "shoulderLift": 1.12,
+    "lashBend": true,
+    "lashWiggle": 0.16,
+    "collarTop": 0.4005524861878453
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "en": {
+      "name": "Silver Fit",
+      "studioTitle": "Silver Fit",
+      "tagline": "Silver-haired gamer",
+      "keywords": "silver gamer motion",
+      "featureHint": "Expressions: Nintendo ON / OFF"
+    }
+  },
+  "expressions": [
+    {
+      "id": "neutral",
+      "name": "Nintendo ON",
+      "nameZh": "Nintendo ON",
+      "params": {},
+      "partVisibility": {
+        "raised_R": true,
+        "raised_L": true,
+        "fore_R": true,
+        "fore_L": true,
+        "device": true,
+        "grab_R": true,
+        "grab_L": true,
+        "device_tone": true,
+        "rest_R": false,
+        "rest_L": false
+      }
+    },
+    {
+      "id": "rest_arms",
+      "name": "Nintendo OFF",
+      "nameZh": "Nintendo OFF",
+      "params": {},
+      "partVisibility": {
+        "raised_R": false,
+        "raised_L": false,
+        "fore_R": false,
+        "fore_L": false,
+        "device": false,
+        "grab_R": false,
+        "grab_L": false,
+        "device_tone": false,
+        "rest_R": true,
+        "rest_L": true
+      }
+    },
+    {
+      "id": "happy_neutral",
+      "name": "Happy · Nintendo ON",
+      "nameZh": "Happy · Nintendo ON",
+      "params": {
+        "ParamMouthForm": 0.85,
+        "ParamEyeRSmile": 1
+      },
+      "partVisibility": {
+        "raised_R": true,
+        "raised_L": true,
+        "fore_R": true,
+        "fore_L": true,
+        "device": true,
+        "grab_R": true,
+        "grab_L": true,
+        "device_tone": true,
+        "rest_R": false,
+        "rest_L": false
+      }
+    },
+    {
+      "id": "happy_rest_arms",
+      "name": "Happy · Nintendo OFF",
+      "nameZh": "Happy · Nintendo OFF",
+      "params": {
+        "ParamMouthForm": 0.85,
+        "ParamEyeRSmile": 1
+      },
+      "partVisibility": {
+        "raised_R": false,
+        "raised_L": false,
+        "fore_R": false,
+        "fore_L": false,
+        "device": false,
+        "grab_R": false,
+        "grab_L": false,
+        "device_tone": false,
+        "rest_R": true,
+        "rest_L": true
+      }
+    },
+    {
+      "id": "sleepy_neutral",
+      "name": "Sleepy · Nintendo ON",
+      "nameZh": "Sleepy · Nintendo ON",
+      "params": {
+        "ParamEyeROpen": 0.38,
+        "ParamEyeLOpen": 0.38
+      },
+      "partVisibility": {
+        "raised_R": true,
+        "raised_L": true,
+        "fore_R": true,
+        "fore_L": true,
+        "device": true,
+        "grab_R": true,
+        "grab_L": true,
+        "device_tone": true,
+        "rest_R": false,
+        "rest_L": false
+      }
+    },
+    {
+      "id": "sleepy_rest_arms",
+      "name": "Sleepy · Nintendo OFF",
+      "nameZh": "Sleepy · Nintendo OFF",
+      "params": {
+        "ParamEyeROpen": 0.38,
+        "ParamEyeLOpen": 0.38
+      },
+      "partVisibility": {
+        "raised_R": false,
+        "raised_L": false,
+        "fore_R": false,
+        "fore_L": false,
+        "device": false,
+        "grab_R": false,
+        "grab_L": false,
+        "device_tone": false,
+        "rest_R": true,
+        "rest_L": true
+      }
+    },
+    {
+      "id": "wink_neutral",
+      "name": "Wink · Nintendo ON",
+      "nameZh": "Wink · Nintendo ON",
+      "params": {
+        "ParamEyeROpen": 0,
+        "ParamMouthForm": 0.55
+      },
+      "partVisibility": {
+        "raised_R": true,
+        "raised_L": true,
+        "fore_R": true,
+        "fore_L": true,
+        "device": true,
+        "grab_R": true,
+        "grab_L": true,
+        "device_tone": true,
+        "rest_R": false,
+        "rest_L": false
+      }
+    },
+    {
+      "id": "wink_rest_arms",
+      "name": "Wink · Nintendo OFF",
+      "nameZh": "Wink · Nintendo OFF",
+      "params": {
+        "ParamEyeROpen": 0,
+        "ParamMouthForm": 0.55
+      },
+      "partVisibility": {
+        "raised_R": false,
+        "raised_L": false,
+        "fore_R": false,
+        "fore_L": false,
+        "device": false,
+        "grab_R": false,
+        "grab_L": false,
+        "device_tone": false,
+        "rest_R": true,
+        "rest_L": true
+      }
+    }
+  ]
+}

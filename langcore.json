@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "name": {
-    "en": "Silver Link",
-    "zh-CN": "Silver Link"
+    "en": "Silver Fit",
+    "zh-CN": "Silver Fit"
   },
-  "description": "Silver Link",
+  "description": "Silver Fit",
   "author": "Misakago",
   "license": "CC-BY-NC-ND-4.0",
   "characters": [
     {
-      "id": "silver-link",
-      "pack": "characters/silver-link/pack.json"
+      "id": "silver-fit",
+      "pack": "characters/silver-fit/pack.json"
     }
   ],
   "accessories": [],
