@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "name": {
-    "zh-CN": "银发少年 Original",
-    "en": "Silver Track"
+    "en": "Silver Motion",
+    "zh-CN": "银发少年 Motion"
   },
-  "description": "Silver Track",
+  "description": "Silver Motion",
   "author": "Misakago",
   "license": "CC-BY-NC-ND-4.0",
   "characters": [
     {
-      "id": "silver-track",
-      "pack": "characters/silver-track/pack.json"
+      "id": "silver-motion",
+      "pack": "characters/silver-motion/pack.json"
     }
   ],
   "accessories": [],
