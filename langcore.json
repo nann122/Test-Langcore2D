@@ -1,1 +1,18 @@
-{"schema":1,"name":{"en":"Silver Cut","zh-CN":"Silver Cut"},"description":"Silver Cut","author":"Misakago","license":"CC-BY-NC-ND-4.0","characters":[{"id":"silver-cut","pack":"characters/silver-cut/pack.json"}],"accessories":[],"plugins":[]}
+{
+  "schema": 1,
+  "name": {
+    "en": "Silver Draw",
+    "zh-CN": "Silver Draw"
+  },
+  "description": "Silver Draw",
+  "author": "Misakago",
+  "license": "CC-BY-NC-ND-4.0",
+  "characters": [
+    {
+      "id": "silver-draw",
+      "pack": "characters/silver-draw/pack.json"
+    }
+  ],
+  "accessories": [],
+  "plugins": []
+}
